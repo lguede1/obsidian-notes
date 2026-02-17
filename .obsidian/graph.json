@@ -1,0 +1,93 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Основы Go\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048348
+      }
+    },
+    {
+      "query": "path:\"Производные типы\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14069206
+      }
+    },
+    {
+      "query": "path:\"Пакеты и модули\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6082262
+      }
+    },
+    {
+      "query": "path:\"Функции и их параметры\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14216226
+      }
+    },
+    {
+      "query": "path:Строки  ",
+      "color": {
+        "a": 1,
+        "rgb": 6184150
+      }
+    },
+    {
+      "query": "path:Интерфейсы  ",
+      "color": {
+        "a": 1,
+        "rgb": 6069206
+      }
+    },
+    {
+      "query": "path:\"Параллельное программирование. Горутины\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 9062313
+      }
+    },
+    {
+      "query": "path:\"Обработка ошибок\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048431
+      }
+    },
+    {
+      "query": "path:\"Сетевое программирование\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16489809
+      }
+    },
+    {
+      "query": "path:\"Потоки и файлы\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6092068
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -0.4,
+  "nodeSizeMultiplier": 1.00155925155925,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 12.0790020790021,
+  "linkStrength": 0.595634095634096,
+  "linkDistance": 304,
+  "scale": 0.34965132239109614,
+  "close": true
+}
